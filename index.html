@@ -4,16 +4,21 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Grid 2100 · Great Britain’s electricity system</title>
-<meta name="description" content="An open scientific observatory of Great Britain’s electricity system. Independent research into electricity demand, weather and the changing grid.">
+<meta name="description" content="An open scientific observatory of Britain’s electricity system. Independent research into electricity demand, weather and the changing grid.">
 <style>
-*{box-sizing:border-box}body{margin:0;background:#faf9f3;color:#103733;font-family:system-ui,sans-serif}main{width:min(92%,1020px);margin:auto}header,footer{display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap;padding:25px 0}strong{font-size:24px;letter-spacing:-1px}strong:before{content:"";display:inline-block;width:23px;height:21px;margin-right:10px;background:repeating-linear-gradient(110deg,#008468 0 3px,transparent 3px 6px)}small{font:12px monospace;letter-spacing:.09em;color:#426860}h1{font:normal clamp(39px,6.2vw,76px)/1.05 Georgia,serif;letter-spacing:-.043em;margin:clamp(38px,6vw,80px) 0 26px;max-width:930px}p{font-size:clamp(17px,2vw,21px);line-height:1.55;max-width:735px}svg{width:100%;display:block;margin:40px 0;color:#007c65}footer{border-top:1px solid #bed3c8;margin-top:42px;font-size:15px}a{color:#006550;text-underline-offset:4px}a:hover{color:#913b00}details{font-size:13px;margin-bottom:30px;color:#47645c}summary{cursor:pointer}
+*{box-sizing:border-box}body{margin:0;background:#faf9f3;color:#103733;font-family:system-ui,sans-serif}main{width:min(92%,1020px);margin:auto}footer{display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap;padding:25px 0}h1{font:normal clamp(39px,6.2vw,76px)/1.05 Georgia,serif;letter-spacing:-.043em;margin:clamp(38px,6vw,80px) 0 26px;max-width:930px}p{font-size:clamp(17px,2vw,21px);line-height:1.55;max-width:735px}svg{width:100%;display:block;margin:40px 0;color:#007c65}footer{border-top:1px solid #bed3c8;margin-top:42px;font-size:15px}a{color:#006550;text-underline-offset:4px}a:hover{color:#913b00}details{font-size:13px;margin-bottom:30px;color:#47645c}summary{cursor:pointer}
+h2{font:normal clamp(32px,4vw,46px)/1.12 Georgia,serif;letter-spacing:-.035em;margin:0 0 20px}
+section+section{border-top:1px solid #bed3c8;margin-top:44px;padding-top:40px}
+ul{font-size:clamp(17px,2vw,21px);line-height:1.55;max-width:735px;padding-left:1.3em}
+li+li{margin-top:.55em}
+li::marker{color:#007c65}
 </style>
 </head>
 <body>
 <main>
-<header><strong>Grid 2100</strong><small>INDEPENDENT RESEARCH</small></header>
-<h1>An open scientific observatory of Great Britain’s electricity system.</h1>
-<p>Our aim is to help electricity system operators reduce the cost and carbon emissions of running the grid.</p>
+<h1>An open scientific observatory of Britain’s electricity system.</h1>
+<p>Grid 2100 is an independent, solo research project by Jack Kelly, aiming to help reduce the cost and carbon emissions of operating the electricity grid.</p>
+<p>The project brings together public datasets, interactive visualisations and new forecasting methods to understand how the grid works and how it’s changing.</p>
 <svg viewBox="0 0 1020 150" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.3">
 <path d="M0 88 C140 77 149 130 240 78 S356 21 440 58 S610 146 710 54 S840 115 1020 60"/>
 <path d="M0 90 C140 80 149 131 240 81 S356 24 440 62 S610 143 710 52 S840 116 1020 64"/>
@@ -32,9 +37,25 @@
 <path d="M0 116 C140 119 149 144 240 120 S356 63 440 114 S610 104 710 26 S840 129 1020 116"/>
 <path d="M0 118 C140 122 149 145 240 123 S356 66 440 118 S610 101 710 24 S840 130 1020 120"/>
 </svg>
-<p>We’re building an interactive explorer to investigate questions like these using public data. We’ll share our methods and findings so others can check the results and try their own ideas.</p>
-<footer><span>Jack Kelly · <a href="mailto:jack@grid-2100.org">jack@grid-2100.org</a></span><a href="https://source.coop/grid-2100">Grid 2100 on Source Cooperative ↗</a></footer>
-<details><summary>Site analytics</summary>This site uses Cloudflare Web Analytics to understand visits and page performance without analytics cookies. <a href="https://www.cloudflare.com/web-analytics/">How it works</a></details>
+<section>
+<h2>Why now?</h2>
+<p>Three recent developments have opened up exciting possibilities for independent scientific research.</p>
+<ul>
+  <li>The British electricity industry is publishing unprecedented amounts of open data.</li>
+  <li>Vast archives of weather observations and forecasts are becoming freely accessible.</li>
+  <li>AI coding and research agents are dramatically reducing the time it takes to bring these datasets together, explore hypotheses and run experiments.</li>
+</ul>
+<p>At the same time, the need for this research is increasingly urgent. Britain faces the twin challenges of decarbonising its electricity system and making electricity more affordable, while operating a grid that’s becoming increasingly complex and decentralised.</p>
+<p><em>How much progress could one scientist, equipped with these new tools and working in the open, make towards solving these problems?</em></p>
+</section>
+<section>
+<h2>Working in the open</h2>
+<p>Code, data, methods and findings are shared openly wherever possible, including experiments that didn’t work.</p>
+<p>Part of the ambition is to make research exceptionally easy to reproduce, challenge and build upon. Ideally, anyone with an AI coding agent should be able to start testing their own hypotheses within minutes.</p>
+<p>Ideas, questions and scientific discussion are very welcome. For now, I’m keeping development small and focused, so I’m not actively seeking pull requests. You’re warmly encouraged to fork the code and explore your own ideas.</p>
+</section>
+<footer><a href="https://github.com/Grid-2100">Grid 2100 on GitHub ↗</a><a href="https://source.coop/grid-2100">Grid 2100 on Source Cooperative ↗</a></footer>
+<details><summary>Site analytics</summary>Cloudflare provides aggregate traffic statistics from server logs. Browser-based analytics are disabled.</details>
 </main>
 </body>
 </html>
